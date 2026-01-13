@@ -177,11 +177,13 @@ a { color: inherit; }
   transform: translateY(-50%);
   height: 32px;
   width: 36px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
+  border-radius: 0px;
+  border:none;
+  border-left: 1px solid var(--border);
   background: transparent;
   color: var(--text);
   cursor: pointer;
+  padding-left: 12px;
 }
 
 .eyeBtn:disabled {
