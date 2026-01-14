@@ -50,7 +50,7 @@ function SecretInput({ label, value, onChange, placeholder }) {
 export default function KeyLoader({ onLoaded }) {
   const [aesKey, setAesKey] = useState('');
   const [rawUrl, setRawUrl] = useState('');
-  const [rpcUrl, setRpcUrl] = useState('');
+  const [rpcUrl, setRpcUrl] = useState('https://bsc-dataseed.binance.org');
   const [loading, setLoading] = useState(false);
 
   const canLoad = useMemo(() => {
